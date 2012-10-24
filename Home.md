@@ -1,14 +1,32 @@
 Welcome to the chinese-support-addon wiki!
 
-### What is this about?
-This is an add-on for the (still beta) version 2 of [Anki](http://ankisrs.net/) SRS software to help learners of Chinese.
+### What is it ?
+This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help learners of Chinese, similar of the [Pinyin toolkit for Anki 1](https://github.com/batterseapower/pinyin-toolkit).
 
-The old Anki 1 plugin,  [Pinyin toolkit](https://github.com/batterseapower/pinyin-toolkit), appears abandoned, and this add-on is intended as a replacement.
+### Word of warning
 
-###What works
-Deriving pinyin readings from a build-in dictionary and showing the text with tone colors and the pinyin as ruby.
+This version is for testing only.
+Cards created with it may become incompatible with later versions. Please don'' use for actual learning.
 
-###What works almost
+### What works
+
+Type some Chinese, and Chinese-support-addon will fill in the pinyin, tone coloring, and translation for you. 
+
+XX
+
+Notes can be conveniently edited, and are rendered in beautiful ruby notation.
+
+XXX
+
+Currently supported are English, German and French (through CEDICT, HanDeDict and CFDICT off-line dictionaries)
+
+XXx
+
+You can put multiple synonyms of the same word on the same note, and Anki will generate cards intelligently, to help you learn each word.
+
+XXX
+
+### What works almost
 At the moment, this add-on contains a simple model that can be used but isn't really Chinese, but shows signs of Japanese.
 
 ###What may be added
