@@ -26,6 +26,6 @@ Lastly, choose your new note type, and validate
 
 ![Installing](http://alysse.org/~thomas/misc/anki2/Add6.png)
 
-You're now all set.
+You're now all set. You can now type your first word in the "Hanzi" field.
 
 ![Installing](http://alysse.org/~thomas/misc/anki2/Add7.png)
