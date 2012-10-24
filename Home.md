@@ -8,23 +8,28 @@ This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help lea
 This version is for testing only.
 Cards created with it may become incompatible with later versions. Please don'' use for actual learning.
 
+
 ### What works
 
 Type some Chinese, and Chinese-support-addon will fill in the pinyin, tone coloring, and translation for you. Pinyin can be user-corrected, and tone coloring is updated automatically.
 
-XX
+![Inputting Hanzi](http://alysse.org/~thomas/misc/anki2/1.png) ![Inputting Hanzi](http://alysse.org/~thomas/misc/anki2/2.png)
+
 
 Notes can be conveniently edited, and are rendered in beautiful ruby notation.
 
-XXX
+![Example card](http://alysse.org/~thomas/misc/anki2/answer.png)
+
 
 Currently supported are English, German and French (through CEDICT, HanDeDict and CFDICT off-line dictionaries)
 
-XXx
+![Dict selection](http://alysse.org/~thomas/misc/anki2/menu.png)
 
 You can put multiple synonyms of the same word on the same note, and Anki will generate cards intelligently, to help you learn each word.
 
-XXX
+![Synonyms question](http://alysse.org/~thomas/misc/anki2/5.png) ![Synonyms answer](http://alysse.org/~thomas/misc/anki2/3.png)
+
+
 
 ###What's coming?
 
