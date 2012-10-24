@@ -1,4 +1,4 @@
-Thank you for installing the Chinese Support Add-on for Anki 2
+Thank you for installing the Chinese Support Add-on for Anki 2.
 
 After installing the add-on from Anki 2's "Add-ons->Browse & Install" menu, there are a few more steps to follow:
 
