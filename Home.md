@@ -10,7 +10,7 @@ Cards created with it may become incompatible with later versions. Please don'' 
 
 ### What works
 
-Type some Chinese, and Chinese-support-addon will fill in the pinyin, tone coloring, and translation for you. 
+Type some Chinese, and Chinese-support-addon will fill in the pinyin, tone coloring, and translation for you. Pinyin can be user-corrected, and tone coloring is updated automatically.
 
 XX
 
@@ -26,8 +26,15 @@ You can put multiple synonyms of the same word on the same note, and Anki will g
 
 XXX
 
-### What works almost
-At the moment, this add-on contains a simple model that can be used but isn't really Chinese, but shows signs of Japanese.
+###What's coming?
 
-###What may be added
-There are some add-ons around that can recolor text. Using that so a tone can be corrected more easily seems feasible.
+* Code cleanup
+* Compatibility with AwesomeTTS or other speech addon.
+* Compatibility with the portable versions of Anki.
+* Pinyin lookup on whole words, not just individual characters (meaning fewer lookup errors)
+* On-line dictionary lookup
+* Automatic generation of simplified/traditional characters
+* Graphs showing the number of known characters/words
+* Support for other transcriptions, besides Pinyin (pending user requests)
+* Generate multiple cards from the same hanzi field, like the new cloze support (prospective)
+* Automatically generate recognition cards for single-characters, based on your deck contents (prospective)
