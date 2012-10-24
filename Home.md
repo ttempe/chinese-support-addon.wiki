@@ -3,14 +3,14 @@ Welcome to the chinese-support-addon wiki!
 ### What is it?
 This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help learners of Chinese, similar of the [Pinyin toolkit for Anki 1](https://github.com/batterseapower/pinyin-toolkit).
 
-### How to setup?
-
-(Setup Instructions)[Setup Instructions]
-
 ### Word of warning
 
 This version is for testing only.
 Cards created with it may become incompatible with later versions. Please don'' use for actual learning.
+
+### How to use it?
+
+Please follow the [Setup Instructions](Setup Instructions)
 
 
 ### What works
