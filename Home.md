@@ -17,8 +17,7 @@ Please follow the [Setup Instructions](Setup Instructions)
 
 Type some Chinese, and Chinese-support-addon will fill in the pinyin, tone coloring, and translation for you. Pinyin can be user-corrected, and tone coloring is updated automatically.
 
-![Inputting Hanzi](http://alysse.org/~thomas/misc/anki2/1.png) ![Inputting Hanzi](http://alysse.org/~thomas/misc/anki2/2.png)
-
+![Inputting Hanzi](http://alysse.org/~thomas/misc/anki2/2.png)
 
 Notes can be conveniently edited, and are rendered in beautiful ruby notation.
 
@@ -27,12 +26,9 @@ Notes can be conveniently edited, and are rendered in beautiful ruby notation.
 
 Currently supported are English, German and French (through CEDICT, HanDeDict and CFDICT off-line dictionaries)
 
-![Dict selection](http://alysse.org/~thomas/misc/anki2/menu.png)
-
 You can put multiple synonyms of the same word on the same note, and Anki will generate cards intelligently, to help you learn each word.
 
 ![Synonyms question](http://alysse.org/~thomas/misc/anki2/5.png) ![Synonyms answer](http://alysse.org/~thomas/misc/anki2/3.png)
-
 
 
 ###What's coming?
@@ -47,3 +43,11 @@ You can put multiple synonyms of the same word on the same note, and Anki will g
 * Support for other transcriptions, besides Pinyin (pending user requests)
 * Generate multiple cards from the same hanzi field, like the new cloze support (prospective)
 * Automatically generate recognition cards for single-characters, based on your deck contents (prospective)
+
+### How to contribute?
+
+This plugin is currently in development. You can help by trying it out, finding out how it isn't working for you, and giving feedback on [Google groups](https://groups.google.com/d/topic/ankisrs/wSb3Paa3ulk/discussion).
+
+You can also help by filling in this wiki with useful learning tips or feature requests. You need to sign in on github first.
+
+Finally, if you're a developper, your help and insights will be welcome. 
