@@ -20,8 +20,6 @@ If you are having difficulties typing Chinese characters, you may need to config
 * On Ubunt Linux or Mac OS : go to System Parameters->Language settings.
 You may need to consult your Operating System's documentation.
 
-Also check out our [Chinese Learning tips](wiki/Learning-Tips).
-
 ### What works
 
 Type some Chinese, and Chinese-support-addon will fill in the pinyin, tone coloring, and translation for you. Pinyin can be user-corrected, and tone coloring is updated automatically.
@@ -52,6 +50,12 @@ You can put multiple synonyms of the same word on the same note, and Anki will g
 * Support for other transcriptions, besides Pinyin (pending user requests)
 * Generate multiple cards from the same hanzi field, like the new cloze support (prospective)
 * Automatically generate recognition cards for single-characters, based on your deck contents (prospective)
+
+### Where to go from here
+
+You may want to read the [Templates documentation](wiki/Templates-documentation) to customize the default templates.
+
+Also, check out the [Chinese Learning tips](wiki/Learning-Tips).
 
 
 ### How to contribute?
