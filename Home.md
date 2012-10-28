@@ -15,6 +15,13 @@ Please follow :
 
 then simply create a new note and type a Chinese word in the "Hanzi" field.
 
+If you are having difficulties typing Chinese characters, you may need to configure a Chinese Input Method (IME) in your operating system. Here's how:
+* [on Windows](http://answers.microsoft.com/en-us/windows/forum/windows_7-desktop/how-can-i-input-chinese-in-windows-7-english/4d6537a3-3e0f-43e6-9fb1-856791f6db78)
+* On Ubunt Linux or Mac OS : go to System Parameters->Language settings.
+You may need to consult your Operating System's documentation.
+
+Also check out our [Chinese Learning tips](wiki/Learning-Tips).
+
 ### What works
 
 Type some Chinese, and Chinese-support-addon will fill in the pinyin, tone coloring, and translation for you. Pinyin can be user-corrected, and tone coloring is updated automatically.
@@ -45,6 +52,7 @@ You can put multiple synonyms of the same word on the same note, and Anki will g
 * Support for other transcriptions, besides Pinyin (pending user requests)
 * Generate multiple cards from the same hanzi field, like the new cloze support (prospective)
 * Automatically generate recognition cards for single-characters, based on your deck contents (prospective)
+
 
 ### How to contribute?
 
