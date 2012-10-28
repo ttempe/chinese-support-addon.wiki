@@ -3,16 +3,16 @@ Welcome to the chinese-support-addon wiki!
 ### What is it?
 This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help learners of Chinese, similar of the [Pinyin toolkit for Anki 1](https://github.com/batterseapower/pinyin-toolkit).
 
-### Word of warning
-
 This version is for testing only.
+
 Cards created with it may become incompatible with later versions. Please don'' use for actual learning.
 
 ### How to make it work?
 
 Please follow :
-* the [Setup Instructions](setup instructions);
-* the [Dictionary Setup Instructions](dictionary setup instructions);
+* the [Setup Instructions](Setup Instructions);
+* the [Dictionary Setup Instructions](Dictionary Setup Instructions);
+
 then simply create a new note and type a Chinese word in the "Hanzi" field.
 
 ### What works
