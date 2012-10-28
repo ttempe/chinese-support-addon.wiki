@@ -8,9 +8,9 @@ This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help lea
 This version is for testing only.
 Cards created with it may become incompatible with later versions. Please don'' use for actual learning.
 
-### How to use it?
+### How to make it work?
 
-Please follow the [Setup Instructions](Setup Instructions)
+Please follow the [Setup Instructions](setup instructions), and the [Dict Setup Instructions](dictionary setup instructions).
 
 
 ### What works
