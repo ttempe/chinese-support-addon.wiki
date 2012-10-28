@@ -30,4 +30,4 @@ You're now all set. You can now type your first word in the "Hanzi" field.
 
 ![Installing](http://alysse.org/~thomas/misc/anki2/Add7.png)
 
-You may now want to [Dictionary Setup Instructions](install a dictionary)
+You may now want to [install a dictionary](Dictionary Setup Instructions)
