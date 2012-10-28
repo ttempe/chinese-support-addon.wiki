@@ -30,6 +30,4 @@ You're now all set. You can now type your first word in the "Hanzi" field.
 
 ![Installing](http://alysse.org/~thomas/misc/anki2/Add7.png)
 
-You may want to choose a dictionary from the menu. Note that this is an extra download (~20Mb).
-
-![Installing](http://alysse.org/~thomas/misc/anki2/menu.png)
+You may now want to [Dictionary Setup Instructions](install a dictionary)
