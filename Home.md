@@ -11,7 +11,7 @@ Cards created with it may become incompatible with later versions. Please don'' 
 
 Please follow :
 * the [Setup Instructions](Wiki/Setup Instructions);
-* the [install a dictionary](Dictionary Setup Instructions)
+* the [install a dictionary](Wiki/Dictionary Setup Instructions)
 
 then simply create a new note and type a Chinese word in the "Hanzi" field.
 
