@@ -10,8 +10,8 @@ Cards created with it may become incompatible with later versions. Please don'' 
 ### How to make it work?
 
 Please follow :
-* the [Setup Instructions](Setup Instructions);
-* the [Dictionary Setup Instructions](Dictionary Setup Instructions);
+* the [Setup Instructions](Wiki/Setup Instructions);
+* the [install a dictionary](Dictionary Setup Instructions)
 
 then simply create a new note and type a Chinese word in the "Hanzi" field.
 
