@@ -28,33 +28,29 @@ Chinese Support Add-on now supports three different transcriptions besides Pinyi
 
 Notes can be conveniently edited, and are rendered in beautiful ruby notation.
 
-![Example card](http://alysse.org/~thomas/misc/anki2/answer.png)
-
-
-Currently supported are English, German and French (through CEDICT, HanDeDict and CFDICT off-line dictionaries)
-
 You can put multiple synonyms of the same word on the same note, and Anki will generate cards intelligently, to help you learn each word.
 
 ![Synonyms question](http://alysse.org/~thomas/misc/anki2/5.png) ![Synonyms answer](http://alysse.org/~thomas/misc/anki2/3.png)
 
+Currently supported are English, German and French (through CEDICT, HanDeDict and CFDICT off-line dictionaries)
 
 ###What's coming?
 
 * Compatibility with AwesomeTTS or other speech addon.
 * Compatibility with the portable versions of Anki.
+* Compatibility with Anki 1 decks
 * Pinyin lookup on whole words, not just individual characters (meaning fewer lookup errors)
 * On-line dictionary lookup (pending user requests)
 * Automatic generation of simplified/traditional characters
 * Graphs showing the number of known characters/words
-* Support for other transcriptions, besides Pinyin (pending user requests)
 * Generate multiple cards from the same hanzi field, like the new cloze support (prospective)
 * Automatically generate recognition cards for single-characters, based on your deck contents (prospective)
 
 ### Where to go from here
 
-You may want to read the [Templates documentation](wiki/Templates-documentation) to customize the default templates.
-
-Also, check out the [Chinese Learning tips](wiki/Learning-Tips).
+* Read the [Templates documentation](wiki/Templates-documentation) to customize the default templates.
+* Read the [Frequently Asked Questions](wiki/Frequently-asked-questions)
+* check out our [Chinese Learning tips](wiki/Learning-Tips).
 
 
 ### How to contribute?
