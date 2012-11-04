@@ -28,3 +28,16 @@ In the near future, the add-on will lookup an installed dictionary automatically
 
 There currently is no simple way to change the model of an existing card.
 It is, however, possible to transform a model to make it support synonyms, by adding all the necessary fields and templates by hand.
+
+### I'm running Linux and I get a SQLAlchemy version warning
+
+
+    /DATA/thomas/Anki/addons/chinese/cjklib/util.py:51: 
+    UserWarning: Module sqlalchemy was already imported from
+    /DATA/thomas/Anki/addons/chinese/sqlalchemy/__init__.pyc, 
+    but /usr/lib/python2.7/dist-packages is being added to sys.path
+    from pkg_resources import (Requirement, resource_filena
+
+That's because the version of SQLAlchemy that's installed on your computer is too recent for the copy of CJKlib that ships with this plugin. 
+
+If the message annoys you, try removing package python-sqlalchemy. Anki1 required it, but not Anki2.
