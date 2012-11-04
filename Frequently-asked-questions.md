@@ -37,7 +37,7 @@ Yes.
 
 Open the dialog box to add a new card, and click "Cards....".
 
-Now, in the middle left field ("Styling"), scroll down to the bottom. You'll see a list of tone numbers and colors. You can specify any color you find on http://html-color-names.com, including Honeydew and Mediumaquamarine.
+Now, in the middle left field ("Styling"), scroll down to the bottom. You'll see a list of tone numbers and colors. You can specify a [web color](http://en.wikipedia.org/wiki/Web_color), by name, using one you  find on http://html-color-names.com, including Honeydew and Mediumaquamarine, as a red, green blue hexadecimal triplet (`#d9b7ce`, `#a00`, ...) or with CSS3 functions like `hsl(...)`.
 
 ### Automatic pinyin generation seems to be on overdrive and generates about 3 options for each character.
 
