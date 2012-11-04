@@ -18,8 +18,8 @@ Function update_fields is called each time you leave an input field in the note 
 The following functions are provided for your convenience. If they are not sufficient, you can also write your own. Check out the "addons/chinese/edit_functions.py" file in your Anki directory to see all available functions.
 
 ### Helper functions
-
-`def colorize(text, ruby_whole=True):
+`
+def colorize(text, ruby_whole=True):
     u'''Add tone color info.
     (can be seen in the card preview, but not the note edit view).
     Works on transcription, hanzi or ruby.
@@ -30,7 +30,7 @@ The following functions are provided for your convenience. If they are not suffi
     Warning : it's not recommended to use this function on hanzi directly,
     since it cannot choose the correct color in the case of 
     多音字 (characters with multiple pronunciations).'''
-
+`
 def no_color(text):
     "Remove tone color info"
     
