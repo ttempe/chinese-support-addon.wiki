@@ -6,6 +6,19 @@ If you want to use a different deck name, go to Tools->Add-ons->Chinese support-
 
 You can find the correct model name by opening the "Add Note" window, clicking the "Type" button at the top, and identifying the type you were using with Anki 1.
 
+### Color gets removed when I edit cards from my Anki1 decks
+
+Please follow these simple steps :
+1) Click "Add",
+2) Click "Cards",
+3) In the "Styling" window (middle left), copy the following :
+    .tone1 {color: red;}
+    .tone2 {color: orange;}
+    .tone3 {color: green;}
+    .tone4 {color: blue;}
+    .tone5 {color: gray;}
+Things should get back to normal.
+
 
 ### Is it possible to change the tone colours, because I use a different colouring system. (Red for first tone is just wrong!)
 
