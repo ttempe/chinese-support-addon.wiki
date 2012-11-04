@@ -19,6 +19,12 @@ The following functions are provided for your convenience. If they are not suffi
 
 ## Helper functions
 
+### get_any(fields_list, fields_dictionary):
+    Searches through a list of field names, and returns the contents of the 1st one that exists.
+
+### set_all(fields_list, fields_dictionary, to):
+    Searches through a list of field names, and set all the ones that exist.
+
 ### colorize(text, ruby_whole=True):
     Add tone color info.
     (can be seen in the card preview, but not the note edit view).
