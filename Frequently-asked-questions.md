@@ -23,7 +23,7 @@ Things should get back to normal.
 
 ### Colors don't display in the edit window, only on the card view.
 
-That's a known bug.
+That's a known issue.
 
 ## Other issues
 
