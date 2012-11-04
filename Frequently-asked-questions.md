@@ -2,7 +2,9 @@
 
 Yes it is.
 Just make sure the name of the deck is "Chinese".
-If you want to use a different deck name, go to Tools->Add-ons->Chinese support->Edit behavior, and modify the condition just after "2nd case"
+If you want to use a different deck name, go to Tools->Add-ons->Chinese support->Edit behavior, and modify the anki1_model_name list at the top of the file.
+
+You can find the correct model name by opening the "Add Note" window, clicking the "Type" button at the top, and identifying the type you were using with Anki 1.
 
 
 ### Is it possible to change the tone colours, because I use a different colouring system. (Red for first tone is just wrong!)
