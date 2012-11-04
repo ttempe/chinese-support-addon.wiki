@@ -10,15 +10,19 @@ You can find the correct model name by opening the "Add Note" window, clicking t
 
 ### Color gets removed when I edit cards from my Anki1 decks
 
-Please follow these simple steps :
-1) Click "Add",
-2) Click "Cards",
-3) In the "Styling" window (middle left), copy the following :
+Please follow these simple steps:
+
+1. Click "Add",
+2. Click "Cards",
+3. In the "Styling" window (middle left), copy the following :
+```css
     .tone1 {color: red;}
     .tone2 {color: orange;}
     .tone3 {color: green;}
     .tone4 {color: blue;}
     .tone5 {color: gray;}
+```
+
 Things should get back to normal.
 
 ### Colors don't display in the edit window, only on the card view.
