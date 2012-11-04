@@ -1,4 +1,4 @@
-### About this feature
+## About this feature
 
 Learning Chinese is a long and personalized process, and there is no single way to do it right.
 In order to help learners make the best of Chinese Pinyin Add-on, you can customize the way notes are entered.
@@ -9,7 +9,7 @@ Note: this is and advanced customization feature not needed for most users. Even
 
 In case you get stuck, you can safely delete file addons/chinese/edit_behavior.py from your Anki directory, and a default version of this file will be re-created the next time you run Anki. Therefore, it is a wise idea to make backups of your working customizations.
 
-### How to modify the Edit Behavior
+## How to modify the Edit Behavior
 
 You can access the file directly from the Tools->Add-ons->Chinese support->Editor behavior.
 
@@ -17,10 +17,10 @@ Function update_fields is called each time you leave an input field in the note 
 
 The following functions are provided for your convenience. If they are not sufficient, you can also write your own. Check out the "addons/chinese/edit_functions.py" file in your Anki directory to see all available functions.
 
-### Helper functions
-`
-def colorize(text, ruby_whole=True):
-    u'''Add tone color info.
+## Helper functions
+
+### colorize(text, ruby_whole=True):
+    Add tone color info.
     (can be seen in the card preview, but not the note edit view).
     Works on transcription, hanzi or ruby.
 
@@ -29,46 +29,43 @@ def colorize(text, ruby_whole=True):
 
     Warning : it's not recommended to use this function on hanzi directly,
     since it cannot choose the correct color in the case of 
-    多音字 (characters with multiple pronunciations).'''
-`
-def no_color(text):
-    "Remove tone color info"
+    多音字 (characters with multiple pronunciations).
+
+### no_color(text):
+    Remove tone color info
     
-def accentuate_pinyin(text, force=False):
-    u'''Add accents to pinyin. 
+### accentuate_pinyin(text, force=False):
+    Add accents to pinyin. 
     Eg: ni2 becomes ní.
     
     Does nothing if the default transcription is not Pinyin,
     unless force=True.
     Nota : also removes coloring. If you want color, please add it last.
-   '''
 
-def no_accents(text):
-    u'''Remove accents.
-    Eg: ní becomes ni2.'''
 
-def ruby(text, transcription=None, only_one=False):
-    u'''Convert hanzi to ruby notation, eg: '你' becomes '你[nǐ]'.
+### no_accents(text):
+    Remove accents.
+    Eg: ní becomes ni2.
+
+### ruby(text, transcription=None, only_one=False):
+    Convert hanzi to ruby notation, eg: '你' becomes '你[nǐ]'.
     This can in turn be used with the {{Ruby:fieldname}} card template,
     to generate beautiful ruby-annotated cards.
 
     If not specified, use the transcription type set in the menubar (eg pinyin).
 
     If not specified, insert all possible pinyin words.
-    '''
-
-def no_tone(text):
-    u'''Removes tone information and coloring.
+    
+### no_tone(text):
+    Removes tone information and coloring.
     Eg: 'ni3' becomes 'ni', 'má' becomes 'ma'
-    '''
-
-def hanzi(text):
-    u'''Returns just the anzi from a Ruby notation. 
+    
+### hanzi(text):
+    Returns just the anzi from a Ruby notation. 
     Eg: '你[nǐ][You]' becomes '你'.
-    '''    
-
-def transcribe(text, transcription=None, only_one=True):
-    u'''Converts to specified transcription.
+    
+### transcribe(text, transcription=None, only_one=True):
+    Converts to specified transcription.
     Eg : 你 becomes nǐ (transcription="Pinyin", only_one=True)
 
     For possible transcription choices, please see the Anki drop-down menu.
@@ -79,30 +76,27 @@ def transcribe(text, transcription=None, only_one=True):
     In the case of a 多音字 (characters with multiple pronunciations), 
     gives all possible pronunciations, unless only_one is set to False.
     Eg : '了' becomes 'le liǎo' (transcription="Pinyin", only_one=False).
-    '''
-
-def translate(text, from_lang="zh", to_lang=None, max_nb_lines=None):
-    u'''Translate to a diferent language. 
+    
+### translate(text, from_lang="zh", to_lang=None, max_nb_lines=None):
+    Translate to a diferent language. 
     Eg: '你好' becomes 'Hello'
     Only installed dictionaries can be used.
 
     to_lang possible values : en (English), de (German), fr (French)
     if to_lang is unspecified, the default language will be used.
-    '''
-
-def colorize_fuse(hanzi, pinyin):
-    u'''Gives color to a Hanzi phrase based on the tone info from a 
+    
+### colorize_fuse(hanzi, pinyin):
+    Gives color to a Hanzi phrase based on the tone info from a 
     corresponding Pinyin phrase.
 
     Eg: "你好" and "ni3 hao3" ->  你好 (both colorized as 3rd tone).
-    '''
+    
+### pinyin(text):
+    Convert to Pinyin
 
-def pinyin(text):
-    u'Convert to Pinyin'
+### mean_word(text):
+    Mean Word generation : not available yet.
 
-def mean_word(text):
-    'Mean Word generation : not available yet.'
-
-def audio(text):
-    'Audio feature : not available yet.'
+### audio(text):
+    Audio feature : not available yet.
 
