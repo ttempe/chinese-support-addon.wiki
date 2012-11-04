@@ -51,6 +51,7 @@ Currently supported are English, German and French (through CEDICT, HanDeDict an
 * Read the [Templates documentation](wiki/Templates-documentation) to customize the default templates.
 * Read the [Frequently Asked Questions](wiki/Frequently-asked-questions)
 * check out our [Chinese Learning tips](wiki/Learning-Tips).
+* How to modify the [edit window behavior](wiki/Edit-Behavior).
 
 
 ### How to contribute?
