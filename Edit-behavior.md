@@ -30,15 +30,15 @@ The following functions are provided for your convenience. If they are not suffi
     (can be seen in the card preview, but not the note edit view).
     Works on transcription, hanzi or ruby.
 
-    In the case of ruby, will colorize the whole character by default.
-    If ruby_whole = False, then will colorize the notation.
+    In the case of ruby, it will colorize only the annotation by default.
+    If ruby_whole = True, then it will colorize the whole character.
 
     Warning : it's not recommended to use this function on hanzi directly,
     since it cannot choose the correct color in the case of 
     多音字 (characters with multiple pronunciations).
 
 ### no_color(text):
-    Remove tone color info
+    Remove tone color info and other HTML pollutions.
     
 ### accentuate_pinyin(text, force=False):
     Add accents to pinyin. 
