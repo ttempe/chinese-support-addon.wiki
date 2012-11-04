@@ -1,3 +1,5 @@
+## Anki 1 Compatibility
+
 ### Is this plugin compatible with Anki 1 Pinyin Toolkit cards?
 
 Yes it is.
@@ -19,6 +21,11 @@ Please follow these simple steps :
     .tone5 {color: gray;}
 Things should get back to normal.
 
+### Colors don't display in the edit window, only on the card view.
+
+That's a known bug.
+
+## Other issues
 
 ### Is it possible to change the tone colours, because I use a different colouring system. (Red for first tone is just wrong!)
 
@@ -53,6 +60,6 @@ It is, however, possible to transform a model to make it support synonyms, by ad
     but /usr/lib/python2.7/dist-packages is being added to sys.path
     from pkg_resources import (Requirement, resource_filena
 
-That's because the version of SQLAlchemy that's installed on your computer is too recent for the copy of CJKlib that ships with this plugin. 
+That's because the version of SQLAlchemy that's installed on your computer is too recent for the copy of CJKlib that ships with this plugin.
 
-If the message annoys you, try removing package python-sqlalchemy. Anki1 required it, but not Anki2.
+It will still work. However, if the message annoys you, try removing package python-sqlalchemy. Anki1 required it, but not Anki2.
