@@ -19,7 +19,7 @@ The following functions are provided for your convenience. If they are not suffi
 
 ### Helper functions
 
-def colorize(text, ruby_whole=True):
+`def colorize(text, ruby_whole=True):
     u'''Add tone color info.
     (can be seen in the card preview, but not the note edit view).
     Works on transcription, hanzi or ruby.
