@@ -1,3 +1,10 @@
+### Is this plugin compatible with Anki 1 Pinyin Toolkit cards?
+
+Yes it is.
+Just make sure the name of the deck is "Chinese".
+If you want to use a different deck name, go to Tools->Add-ons->Chinese support->Edit behavior, and modify the condition just after "2nd case"
+
+
 ### Is it possible to change the tone colours, because I use a different colouring system. (Red for first tone is just wrong!)
 
 Yes.
@@ -17,3 +24,7 @@ You could just blindly choose the first one, to fall back to the old behavior. O
 
 In the near future, the add-on will lookup an installed dictionary automatically, saving you the effort, and will display multiple pronunciations only when it's hard to guess or if you didn't install a dictionary.
 
+### I used another model, and now I want to add synonyms.
+
+There currently is no simple way to change the model of an existing card.
+It is, however, possible to transform a model to make it support synonyms, by adding all the necessary fields and templates by hand.
