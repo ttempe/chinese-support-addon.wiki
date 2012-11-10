@@ -38,12 +38,8 @@ Currently supported are English, German and French (through CEDICT, HanDeDict an
 
 * Compatibility with AwesomeTTS or other speech addon.
 * Compatibility with the portable versions of Anki.
-* Compatibility with Anki 1 decks
-* Pinyin lookup on whole words, not just individual characters (meaning fewer lookup errors)
-* On-line dictionary lookup (pending user requests)
 * Automatic generation of simplified/traditional characters
 * Graphs showing the number of known characters/words
-* Generate multiple cards from the same hanzi field, like the new cloze support (prospective)
 * Automatically generate recognition cards for single-characters, based on your deck contents (prospective)
 
 ### Where to go from here
