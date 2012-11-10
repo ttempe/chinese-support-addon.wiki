@@ -53,14 +53,18 @@ The following functions are provided for your convenience. If they are not suffi
     Remove accents.
     Eg: ní becomes ni2.
 
-### ruby(text, transcription=None, only_one=False):
+### ruby(text, transcription=None, only_one=False, try_dict_first=True):
     Convert hanzi to ruby notation, eg: '你' becomes '你[nǐ]'.
     This can in turn be used with the {{Ruby:fieldname}} card template,
     to generate beautiful ruby-annotated cards.
 
     If not specified, use the transcription type set in the menubar (eg pinyin).
 
-    If not specified, insert all possible pinyin words.
+    if try_dict_first, looks up sequences of characters in the selected words dictionary
+    to supply a better transcription.
+
+    If not specified, insert all possible pinyin words for characters not found
+    in words dictionary.
     
 ### no_tone(text):
     Removes tone information and coloring.
@@ -76,7 +80,7 @@ The following functions are provided for your convenience. If they are not suffi
     Eg : 你 becomes nǐ (transcription="Pinyin", only_one=True)
 
     if try_tict_first is set and transcription is Pinyin or Bopomofo, 
-    then first try to lookup word in dictionary. 
+    then first try to lookup word in the selected dictionary. 
     If it fails, or if there were multiple possible transcriptions, then 
     look up each character one by one. 
 
