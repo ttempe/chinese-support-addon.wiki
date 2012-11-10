@@ -116,3 +116,7 @@ The following functions are provided for your convenience. If they are not suffi
 ### audio(text):
     Audio feature : not available yet.
 
+### no_sound(text):
+    Remove the [sound:xxx.mp3] tag that's added by Anki when you record a sound into a field.
+    If you don't remove it before taking data from one field to another, it will likely be 
+    duplicated, and play twice in a row.
