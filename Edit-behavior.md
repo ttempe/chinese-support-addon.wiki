@@ -70,9 +70,15 @@ The following functions are provided for your convenience. If they are not suffi
     Returns just the anzi from a Ruby notation. 
     Eg: '你[nǐ][You]' becomes '你'.
     
-### transcribe(text, transcription=None, only_one=True):
+### transcribe(text, transcription=None, only_one=True, try_dict_first=True):
+
     Converts to specified transcription.
     Eg : 你 becomes nǐ (transcription="Pinyin", only_one=True)
+
+    if try_tict_first is set and transcription is Pinyin or Bopomofo, 
+    then first try to lookup word in dictionary. 
+    If it fails, or if there were multiple possible transcriptions, then 
+    look up each character one by one. 
 
     For possible transcription choices, please see the Anki drop-down menu.
     Tools->Add-ons->Chinese support->Set transcription
