@@ -14,3 +14,5 @@ The idea here is to take the [Cloze Support in Anki 2](http://ankisrs.net/docs/d
 * automatically add definition of clozed item
 * give option of adding pinyin as a hint to the cloze deletion (through Add-ons->Chinese Support option)
 * automatically fill in Pinyin (or other transcription) field.
+
+Initial idea is demonstrated [here](https://github.com/brentdurbin/chinese-support-addon)
