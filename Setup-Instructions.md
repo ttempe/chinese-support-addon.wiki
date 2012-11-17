@@ -18,7 +18,7 @@ Choose a model, and click "OK"
 * **Add: Chinese (Compatibility)** is the best model if you are used to Anki 1, or want to use long phrases or short text
 * **Add: Chinese Ruby (+synonyms)** is better for learning single words. It also lets you type multiple Chinese words or spellings with the same meaning. **It is currently incompatible with Ankiweb or mobile clients**.
 
-You can try both, later. If unsure, choose **Chinese Ruby (+synonyms)**.
+You can try both, later. If unsure, choose **Chinese (Compatibility)**.
 
 ![Installing](http://alysse.org/~thomas/misc/anki2/Add4.png)
 
