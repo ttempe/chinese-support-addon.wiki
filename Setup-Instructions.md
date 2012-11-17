@@ -14,7 +14,11 @@ Click on "Add"
 
 ![Installing](http://alysse.org/~thomas/misc/anki2/Add3.png)
 
-Choose "Add: Chinese word", and click "OK"
+Choose a model, and click "OK"
+* **Add: Chinese (Compatibility)** is the best model if you are used to Anki 1, or want to use long phrases or short text
+* **Add: Chinese Ruby (+synonyms)** is better for learning single words. It also lets you type multiple Chinese words or spellings with the same meaning.
+
+You can try both, later. If unsure, choose **Chinese Ruby (+synonyms)**.
 
 ![Installing](http://alysse.org/~thomas/misc/anki2/Add4.png)
 
@@ -26,7 +30,7 @@ Lastly, choose your new note type, and validate
 
 ![Installing](http://alysse.org/~thomas/misc/anki2/Add6.png)
 
-You're now all set. You can now type your first word in the "Hanzi" field.
+You're now all set. You can now type your first Chinese word in the "Hanzi" field.
 
 ![Installing](http://alysse.org/~thomas/misc/anki2/Add7.png)
 
