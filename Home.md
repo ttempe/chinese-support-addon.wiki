@@ -5,13 +5,14 @@ This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help lea
 
 This is a development version. Please wait a few more weeks if you are not familiar with Anki. Newer versions may have different card templates or lists of fields, that will not be applied automatically on cards you create with this version.
 
-### How to make it work?
+### Index :
 
-Please follow :
-* the [Setup Instructions](wiki/Setup-Instructions);
-* the [install a dictionary](wiki/Dictionary-Setup-Instructions)
-
-then simply create a new note and type a Chinese word in the "Hanzi" field.
+* [Setup instructions](wiki/Setup-Instructions);
+* [How to install a dictionary](wiki/Dictionary-Setup-Instructions)
+* [Templates documentation](wiki/Templates-documentation) to customize the default templates.
+* [Frequently Asked Questions](wiki/Frequently-asked-questions)
+* [Chinese Learning tips](wiki/Learning-Tips).
+* [Edit window behavior](wiki/Edit-Behavior).
 
 If you are having difficulties typing Chinese characters, you may need to configure a Chinese Input Method (IME) in your operating system. Here's how:
 * [on Windows](http://answers.microsoft.com/en-us/windows/forum/windows_7-desktop/how-can-i-input-chinese-in-windows-7-english/4d6537a3-3e0f-43e6-9fb1-856791f6db78)
@@ -41,14 +42,6 @@ Currently supported are English, German and French (through CEDICT, HanDeDict an
 * Automatic generation of simplified/traditional characters
 * Graphs showing the number of known characters/words
 * Automatically generate recognition cards for single-characters, based on your deck contents (prospective)
-
-### Where to go from here
-
-* Read the [Templates documentation](wiki/Templates-documentation) to customize the default templates.
-* Read the [Frequently Asked Questions](wiki/Frequently-asked-questions)
-* check out our [Chinese Learning tips](wiki/Learning-Tips).
-* How to modify the [edit window behavior](wiki/Edit-Behavior).
-
 
 ### How to contribute?
 
