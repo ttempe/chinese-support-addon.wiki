@@ -21,27 +21,19 @@ You may need to consult your Operating System's documentation.
 
 ### What works
 
-Type some Chinese, and Chinese support Add-on will fill in the transcription, tone coloring, and translation for you. Transcription can be user-corrected, and tone coloring is updated automatically.
+Features:
+* Type some Chinese, we will fill in the transcription, tone coloring, and translation for you. 
+* support for 5 different transcriptions
+* support for translation in English, French, and German (through off-line dictionaries)
+* support for Chinese Text-to-speech (only Mandarin, through GoogleTTS)
 
-Chinese Support Add-on now supports three different transcriptions besides Pinyin.
-
-![Inputting Hanzi](http://alysse.org/~thomas/misc/anki2/2.png)
-
-Notes can be conveniently edited, and are rendered in beautiful ruby notation.
-
-You can put multiple synonyms of the same word on the same note, and Anki will generate cards intelligently, to help you learn each word.
+Advanced features:
+**Chinese Support Add-on** brings to you the experience of advanced Chinese learners, with:
+* synonyms support (with the Ruby model) : put multiple chinese words on the same note!
+* intelligent handling of characters with multiple pronunciations (多音字), with lookup of pronunciation in the words dictionary (词典) first (if available).
+* advanced configurability of the edit behavior makes it easier for you to hack the add-on.
 
 ![Synonyms question](http://alysse.org/~thomas/misc/anki2/5.png) ![Synonyms answer](http://alysse.org/~thomas/misc/anki2/3.png)
-
-Currently supported are English, German and French (through CEDICT, HanDeDict and CFDICT off-line dictionaries)
-
-###What's coming?
-
-* Compatibility with AwesomeTTS or other speech addon.
-* Compatibility with the portable versions of Anki.
-* Automatic generation of simplified/traditional characters
-* Graphs showing the number of known characters/words
-* Automatically generate recognition cards for single-characters, based on your deck contents (prospective)
 
 ### How to contribute?
 
