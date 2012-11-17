@@ -67,3 +67,9 @@ It is, however, possible to transform a model to make it support synonyms, by ad
 That's because the version of SQLAlchemy that's installed on your computer is too recent for the copy of CJKlib that ships with this plugin.
 
 It will still work. However, if the message annoys you, try removing package python-sqlalchemy. Anki1 required it, but not Anki2.
+
+### The sound recording doesn't match my Hanzi!
+
+That's a known issue. Because Google TTS gives the pronunciation based on a given Hanzi, not transcription, it can sometimes use a different transcription from your Anki note.
+
+In this case, you may want to remove the recording altogether, or record your own.
