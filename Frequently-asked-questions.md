@@ -73,3 +73,14 @@ It will still work. However, if the message annoys you, try removing package pyt
 That's a known issue. Because Google TTS gives the pronunciation based on a given Hanzi, not transcription, it can sometimes use a different transcription from your Anki note.
 
 In this case, you may want to remove the recording altogether, or record your own.
+
+### What's the difference between the two models?
+
+* **Chinese (Compatibility)** is the best model if you are used to Anki 1, or want to use long phrases or short text
+* **Chinese Ruby (+synonyms)** is better suited for learning single words. It lets you put multiple Chinese words or alternate spellings on a single note (in the Hanzi2... Hanzi4 fields), which is handy when learning Chinese.
+
+Both work the same way : you type some chinese phrase or sentence in the first field, and extra information (translation, transcription, pronunciation...) are added automatically to the note. You can then update them to your liking.
+
+It is OK to mix both models. However, you can't convert a note to a different model after it has been created.
+
+For beginners, any model will work.
