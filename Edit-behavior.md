@@ -25,6 +25,10 @@ The following functions are provided for your convenience. If they are not suffi
 ### set_all(fields_list, fields_dictionary, to):
     Searches through a list of field names, and set all the ones that exist.
 
+### has_field(dico, fields):
+
+    Check if one of the named fields exists in the field list
+
 ### colorize(text, ruby_whole=True):
     Add tone color info.
     (can be seen in the card preview, but not the note edit view).
@@ -113,8 +117,17 @@ The following functions are provided for your convenience. If they are not suffi
 ### mean_word(text):
     Mean Word generation : not available yet.
 
-### audio(text):
-    Audio feature : not available yet.
+### sound(text, source=None):
+    Returns sound tag for a given Hanzi string.
+
+    If the sound does not already exist in the media directory, then
+    attempt to obtain it from the specified source.
+    if the specified source is omitted, use the one selected in the
+    tools menu.
+    If it fails (eg: no network connexion while trying to retrieve 
+    speech from Google TTS), return nothing.
+
+    Does not work with pinyin or other transcriptions.
 
 ### no_sound(text):
     Remove the [sound:xxx.mp3] tag that's added by Anki when you record a sound into a field.
