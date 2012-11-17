@@ -37,7 +37,7 @@ Yes.
 
 Open the dialog box to add a new card, and click "Cards....".
 
-Now, in the middle left field ("Styling"), scroll down to the bottom. You'll see a list of tone numbers and colors. You can specify a [web color](http://en.wikipedia.org/wiki/Web_color), by name, using one you  find on http://html-color-names.com, including Honeydew and Mediumaquamarine, as a red, green blue hexadecimal triplet (`#d9b7ce`, `#a00`, ...) or with CSS3 functions like `hsl(...)`.
+Now, in the middle left field ("Styling"), scroll down to the bottom. You'll see a list of tone numbers and colors. You can specify a [web color](http://en.wikipedia.org/wiki/Web_color), by name, using one you  find on http://html-color-names.com, including Honeydew and Mediumaquamarine.
 
 ### Automatic pinyin generation seems to be on overdrive and generates about 3 options for each character.
 
@@ -55,20 +55,7 @@ In the near future, the add-on will lookup an installed dictionary automatically
 There currently is no simple way to change the model of an existing card.
 It is, however, possible to transform a model to make it support synonyms, by adding all the necessary fields and templates by hand.
 
-### I'm running Linux and I get a SQLAlchemy version warning
-
-
-    /DATA/thomas/Anki/addons/chinese/cjklib/util.py:51: 
-    UserWarning: Module sqlalchemy was already imported from
-    /DATA/thomas/Anki/addons/chinese/sqlalchemy/__init__.pyc, 
-    but /usr/lib/python2.7/dist-packages is being added to sys.path
-    from pkg_resources import (Requirement, resource_filena
-
-That's because the version of SQLAlchemy that's installed on your computer is too recent for the copy of CJKlib that ships with this plugin.
-
-It will still work. However, if the message annoys you, try removing package python-sqlalchemy. Anki1 required it, but not Anki2.
-
-### The sound recording doesn't match my Hanzi!
+### The sound from Google TTS doesn't match my Pinyin!
 
 That's a known issue. Because Google TTS gives the pronunciation based on a given Hanzi, not transcription, it can sometimes use a different transcription from your Anki note.
 
@@ -76,7 +63,7 @@ In this case, you may want to remove the recording altogether, or record your ow
 
 ### What's the difference between the two models?
 
-* **Chinese (Compatibility)** is the best model if you are used to Anki 1, or want to use long phrases or short text
+* **Chinese (Compatibility)** is the best model if you are used to Anki 1, or want to use long phrases or short text. It's the only one compatible with Ankiweb or mobile clients as of now.
 * **Chinese Ruby (+synonyms)** is better suited for learning single words. It lets you put multiple Chinese words or alternate spellings on a single note (in the Hanzi2... Hanzi4 fields), which is handy when learning Chinese.
 
 Both work the same way : you type some chinese phrase or sentence in the first field, and extra information (translation, transcription, pronunciation...) are added automatically to the note. You can then update them to your liking.
