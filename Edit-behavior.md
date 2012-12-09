@@ -70,6 +70,20 @@ The following functions are provided for your convenience. If they are not suffi
     If not specified, insert all possible pinyin words for characters not found
     in words dictionary.
     
+### ruby_top(text):
+    Extract the top (pronunciation) part of a ruby string.
+
+### ruby_bottom(txt):
+    Extract the bottom part of a ruby string.
+ 
+### hide(text, hidden)
+    Add hidden keyword to string (typically Hanzi and toneless pinyin),
+    to make a note searchable in the 'browse' window
+    
+### hide_ruby(text)
+    Append hidden hanzi and toneless pinyin to a ruby string,
+    to make a note searchable in the 'browse' window.
+
 ### no_tone(text):
     Removes tone information and coloring.
     Eg: 'ni3' becomes 'ni', 'má' becomes 'ma'
@@ -110,7 +124,7 @@ The following functions are provided for your convenience. If they are not suffi
     corresponding Pinyin phrase.
 
     Eg: "你好" and "ni3 hao3" ->  你好 (both colorized as 3rd tone).
-    
+
 ### pinyin(text):
     Convert to Pinyin
 
