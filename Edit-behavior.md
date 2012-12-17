@@ -147,3 +147,11 @@ The following functions are provided for your convenience. If they are not suffi
     Remove the [sound:xxx.mp3] tag that's added by Anki when you record a sound into a field.
     If you don't remove it before taking data from one field to another, it will likely be 
     duplicated, and play twice in a row.
+
+### separate_pinyin(text, force=False):
+    Separate pinyin syllables with whitespaces.
+    Eg: "Yīlù píng'ān" becomes "Yī lù píng ān"
+
+    Does nothing if the default transcription is not pinyin, 
+    unless Force=True
+    Useful for people pasting Pinyin from Google Translate.
