@@ -71,3 +71,13 @@ Both work the same way : you type some chinese phrase or sentence in the first f
 It is OK to mix both models. However, you can't convert a note to a different model after it has been created.
 
 For beginners, any model will work.
+
+### Can I have cards for listening comprehension?
+
+You can add one yourself easily (this is one of Anki's more powerful features). 
+Here's to make a "Listening" model:
+1) Click on Add
+2) Select your "Chinese (Compatible)" note type, and click on "Cards"
+3) Click on "+" in the upper right corner
+4) Replace the contents of the "Front Template" with "{{sound}}Listen!"
+5) Click "More->Rename", and rename "Card3" to "Listening"
