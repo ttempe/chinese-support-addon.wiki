@@ -3,7 +3,7 @@ Welcome to the chinese-support-addon wiki!
 ### What is it?
 This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help learners of Chinese, similar of the [Pinyin toolkit for Anki 1](https://github.com/batterseapower/pinyin-toolkit).
 
-(http://alysse.org/~thomas/misc/anki2/Add.png)
+![Edit window](http://alysse.org/~thomas/misc/anki2/Add.png)
 
 ### Index :
 
