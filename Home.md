@@ -3,6 +3,10 @@ Welcome to the chinese-support-addon wiki!
 ### What is it?
 This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help learners of Chinese, similar of the [Pinyin toolkit for Anki 1](https://github.com/batterseapower/pinyin-toolkit).
 
+See also:
+* the [Support forum](https://groups.google.com/d/msg/anki-addons/YZmzNpmEuaY/OKbqbfGaMA0J)
+* the [Bug Tracker](https://github.com/ttempe/chinese-support-addon/issues)
+
 ![Edit window](http://alysse.org/~thomas/misc/anki2/Add.png)
 
 ### Index :
@@ -35,10 +39,3 @@ Advanced features:
 
 ![Synonyms question](http://alysse.org/~thomas/misc/anki2/5.png) ![Synonyms answer](http://alysse.org/~thomas/misc/anki2/3.png)
 
-### How to contribute?
-
-This plugin is currently in development. You can help by trying it out, finding out how it isn't working for you, and giving feedback on [Google groups](https://groups.google.com/d/topic/ankisrs/wSb3Paa3ulk/discussion).
-
-You can also help by filling in this wiki with useful learning tips or feature requests. You need to sign in on github first.
-
-Finally, if you're a developper, your help and insights will be welcome. 
