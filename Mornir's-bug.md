@@ -4,7 +4,7 @@ While there's no good solution for now, below is a simple workaround to get your
 
 1. Move your Anki folder from your <tt>My documents</tt> folder to the <tt>c:\</tt> folder.
 
-2. Download <a href="http://alysse.org/~ttempe/misc/anki2/anki.bat">this program</a>, and save it to your Anki installation path (typically <tt>c:\Program files (x86)\Anki\</tt>)
+2. Download <a href="http://alysse.org/~ttempe/misc/anki2/anki.bat">this small program</a>, and save it to your Anki installation path (typically <tt>c:\Program files (x86)\Anki\</tt>)
 
 3. From now on, you should always run Anki by executing this new <tt>anki.bat</tt> file. You may want to pin it to your Start menu.
 
