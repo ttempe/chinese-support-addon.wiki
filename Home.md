@@ -1,7 +1,7 @@
 Welcome to the chinese-support-addon wiki!
 
-### What is it?
-This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help learners of Chinese, similar of the [Pinyin toolkit for Anki 1](https://github.com/batterseapower/pinyin-toolkit).
+### Description
+This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help learners of Chinese, similar to the [Pinyin toolkit for Anki1](https://github.com/batterseapower/pinyin-toolkit).
 
 See also:
 * the [Support forum](https://groups.google.com/d/msg/anki-addons/YZmzNpmEuaY/OKbqbfGaMA0J)
