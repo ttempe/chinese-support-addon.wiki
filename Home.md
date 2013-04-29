@@ -6,7 +6,7 @@ This is an add-on for the [Anki 2](http://ankisrs.net/) SRS software to help lea
 See also:
 * the [Support forum](https://groups.google.com/d/msg/anki-addons/YZmzNpmEuaY/OKbqbfGaMA0J)
 * the [Bug Tracker](https://github.com/ttempe/chinese-support-addon/issues)
-* [Mornir's bug](Mornir%27s-bug)
+* [Mornir's bug](https://github.com/ttempe/chinese-support-addon/wiki/Mornir%27s-bug)
 
 ![Edit window](http://alysse.org/~thomas/misc/anki2/Add.png)
 
