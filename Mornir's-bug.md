@@ -9,3 +9,5 @@ While there's no good solution for now, below is a simple workaround to get your
 3. From now on, you should always run Anki by executing this new <tt>anki.bat</tt> file. You may want to pin it to your Start menu.
 
 If you run the old Anki command, it will bring up a new (empty) Anki session, or start the Anki2 upgrade wizard (in case you had Anki1 on the same computer).
+
+You will still encounter an error message when trying to download a dictionary. However, you can use the on-line (Microsoft Translate) feature. This limitation will be corrected at a later date.
