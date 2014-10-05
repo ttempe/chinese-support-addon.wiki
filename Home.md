@@ -7,7 +7,7 @@ See also:
 * the [Support forum](https://groups.google.com/d/msg/anki-addons/YZmzNpmEuaY/OKbqbfGaMA0J)
 * the [Bug Tracker](https://github.com/ttempe/chinese-support-addon/issues)
 
-![Edit window](http://alysse.org/~thomas/misc/anki2/Add.png)
+![Edit window](http://alysse.org/~thomas/misc/anki2/c10.png)
 
 ### Index :
 
@@ -34,5 +34,4 @@ Advanced features:
 * intelligent handling of characters with multiple pronunciations (多音字), with lookup of pronunciation in the words dictionary (词典) first (if available).
 * advanced configurability of the edit behavior makes it easier for you to hack the add-on.
 
-![Synonyms question](http://alysse.org/~thomas/misc/anki2/5.png) ![Synonyms answer](http://alysse.org/~thomas/misc/anki2/3.png)
-
+![Edit window](http://alysse.org/~thomas/misc/anki2/c11.png)
