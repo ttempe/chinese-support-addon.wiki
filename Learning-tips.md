@@ -5,11 +5,6 @@ Please don't hesitate to add your recommendations (you need to sign-in to Github
 
 Chinese, maybe more than other languages, has many, many synonyms (chinese words with very similar meanings). They can cause quite a headache to SRS users, as one question still has to have a single answer. Here are two suggestions to help you tackle that issue.
 
-### Put synonyms together on a note
-
-The Chinese Ruby model has multiple "Hanzi" fields that let you input alternate spellings or close synonyms. Anki will then drill you on each hanzi, in each direction, while adding context information from its other synonyms.
-
-Be warned, however, that there's no easy way to group together or split apart Hanzi on a single note.
 
 ### Distinguish synonyms to learn them better
 
