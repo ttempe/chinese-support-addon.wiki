@@ -3,19 +3,13 @@
 ### Is this plugin compatible with Anki 1 Pinyin Toolkit cards?
 
 Yes it is.
-
-Just make sure the name of the deck is "Chinese".
-If you want to use a different deck name, go to Tools->Add-ons->Chinese support->Edit behavior, and modify the anki1_model_name list at the top of the file.
-
-You can find the correct model name by opening the "Add Note" window, clicking the "Type" button at the top, and identifying the type you were using with Anki 1.
+Just check the "汉字" button on top of the "Add" window. 
 
 ### Color gets removed when I edit cards from my Anki1 decks
 
-Please follow these simple steps:
-
 1. Click "Add",
 2. Click "Cards",
-3. In the "Styling" window (middle left), copy the following :
+3. In the "Styling" window (middle left), paste the following :
 ```css
     .tone1 {color: red;}
     .tone2 {color: orange;}
@@ -23,9 +17,6 @@ Please follow these simple steps:
     .tone4 {color: blue;}
     .tone5 {color: gray;}
 ```
-
-Things should get back to normal.
-
 
 ## Notes and models
 
