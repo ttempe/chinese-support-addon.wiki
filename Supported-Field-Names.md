@@ -1,0 +1,29 @@
+This page describes the different types of fields that the Chinese support addon supports and the names for which they will work. Names are separated by "/".
+
+Knowing which field names are accepted is useful if you want to make your own note types, or if you want to add Pinyin and Bopomofo on the same card.
+
+Accepted field names as well as other settings can be found and edited under Tools->Chinese support->Edit Behavior.
+
+***
+
+
+ <table style="width:100%">
+  <tr>
+    <td>Field Type</td>
+    <td>Field Names</td>
+    <td>Description</td>
+    <td>Notes</td>
+  </tr>
+  <tr>
+    <td>Hanzi_fields</td>
+    <td>Expression/Hanzi/Chinese/汉字/漢字/中文</td>
+    <td>Input the word you want to study here.</td>
+    <td>Will only accept Chinese characters (Simplified or Traditional). Will not accept Pinyin. Other fields depend on this field.</td>
+  </tr>
+  <tr>
+    <td>Meaning_fields</td>
+    <td>Meaning/Definition/意思/翻译/翻譯/解释/解釋</td>
+    <td>Will auto-fill with the meaning of the word pasted in Hanzi_fields.</td>
+    <td>Will use the dictionary specified under Tools->Chinese Support->Set Transcription. If no dictionary is specified, this field will not fill.</td>
+  </tr>
+</table> 
