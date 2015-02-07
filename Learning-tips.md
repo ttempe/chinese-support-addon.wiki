@@ -8,6 +8,20 @@ Please don't hesitate to add your recommendations (you need to sign-in to Github
 * Start slow, aim high. If you add too many cards the 1st week, you won't be able to keep up when your enthusiasm fades.
 * Look at your statistics every day. Focus on your progress, eg: celebrate when you get to 50 caracters.
 
+## What's a good starting deck for learning Chinese?
+
+it may seem counter-intuitive, but I highly recommend you don't start with a ready-made deck. It feels like learning the phone book.
+
+You have to get a feel for each word or character you learn, and for that, it's best if you start with lessons, and add vocabulary as you learn it. The effort you spend fumbling typing chinese is time well spent.
+
+## How to deal with leeches (hard-to remember words)?
+
+Context is very important for effective memorization. Try to look up a word on the Internet, ask a friend, or create a mnemonic.
+
+You can look up a word in [Baidu Image](http://image.baidu.com), choose a vivid illustration, and paste it in your deck. This works well for more abstract concepts.
+
+Also, don't be ashamed to just suspend it for a few weeks or months. Most likely, it will be easier to learn then.
+
 ## Dealing with synonyms
 
 Chinese, maybe more than other languages, has many, many synonyms (chinese words with very similar meanings). They can cause quite a headache to SRS users, as one question still has to have a single answer. Here are two suggestions to help you tackle that issue.
