@@ -62,6 +62,14 @@ Eg: "My head is spinning" can be written "头昏" or "头昏眼花". If you know
 
 Silhouette also leaves out non-Chinese characters. This will help you create notes for grammar forms. Eg, "The more A, the more B" can be written "越A越B“. Silhouetting will give "_A_B", which expresses clearly what you're trying to remember without revealing it.
 
+## Usage
+
+### How to correct tone numbers?
+
+The add-on is written to make it easy to correct tones in the Reading (or Pinyin) field. 
+
+Eg: if it says: fèn, just suffix your desired tone number (eg: fèn1), and leave the field. The add-on will auto-corrected the field to fēn. Tone coloring, including Color and Ruby fields, will be updated as well.
+
 ## Issues
 
 ### The sound from Google TTS doesn't match my Pinyin!
