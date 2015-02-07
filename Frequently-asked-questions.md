@@ -54,6 +54,14 @@ Here's to make a "Listening" model:
 4. Replace the contents of the "Front Template" with "{{sound}}Listen!"
 5. Click "More->Rename", and rename "Card3" to "Listening"
 
+### What is the Silhouette field for?
+
+Silhouette is meant to be added to the front side of recall cards. It will hint you at what word you're trying to remember. 
+
+Eg: "My head is spinning" can be written "头昏" or "头昏眼花". If you know both, Silhouette will help you remember what you're looking for.
+
+Silhouette also leaves out non-Chinese characters. This will help you create notes for grammar forms. Eg, "The more A, the more B" can be written "越A越B“. Silhouetting will give "_A_B", which expresses clearly what you're trying to remember without revealing it.
+
 ## Issues
 
 ### The sound from Google TTS doesn't match my Pinyin!
