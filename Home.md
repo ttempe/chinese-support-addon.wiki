@@ -29,9 +29,9 @@ Features:
 * Type some Chinese, we will fill in the transcription, tone coloring, and translation for you. 
 * support for 5 different transcriptions
 * support for translation in English, French, and German (through off-line dictionaries)
-* support for Chinese Text-to-speech (only Mandarin, through GoogleTTS or Baidu Translate. If you are living in PR China, you may want o use Baidu Translate, as GoogleTTS is often undergoing censorship)
+* support for Chinese Text-to-speech through GoogleTTS (Mandarin and Cantonese) or Baidu Translate (Mandarin only). If you are living in PR China, you may want to use Baidu Translate as GoogleTTS is often undergoing censorship
 
 Advanced features:
-* intelligent handling of characters with multiple pronunciations (多音字), with lookup of pronunciation in the words dictionary (词典) first (if available).
+* intelligent handling of characters with multiple pronunciations (多音字) with lookup of pronunciation in the words dictionary (词典) first (if available).
 * advanced configurability of the edit behavior makes it easier for you to hack the add-on.
 
