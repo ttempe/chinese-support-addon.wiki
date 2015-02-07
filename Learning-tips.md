@@ -1,6 +1,13 @@
 Here is a placeholder for tips on learning Chinese with Anki and Chinese-support-addon. 
 Please don't hesitate to add your recommendations (you need to sign-in to Github first).
 
+## General tips:
+
+* Be sure to review every day. Find a way to include Anki in your daily routine (eg: before sleeping, or during your commute) to keep going past the 3-months period.
+* If you have one-on-one lessons: ask your teacher to add the new vocabulary for you (the teacher can have a synced copy of each student's deck with the "File->Switch profile" feature.)
+* Start slow, aim high. If you add too many cards the 1st week, you won't be able to keep up when your enthusiasm fades.
+* Look at your statistics every day. Focus on your progress, eg: celebrate when you get to 50 caracters.
+
 ## Dealing with synonyms
 
 Chinese, maybe more than other languages, has many, many synonyms (chinese words with very similar meanings). They can cause quite a headache to SRS users, as one question still has to have a single answer. Here are two suggestions to help you tackle that issue.
