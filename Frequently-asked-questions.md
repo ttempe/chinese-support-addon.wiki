@@ -27,21 +27,29 @@ Please follow these simple steps:
 Things should get back to normal.
 
 
-## Other issues
+## Notes and models
 
-### Is it possible to change the tone colours, because I use a different colouring system. (Red for first tone is just wrong!)
+### "Chinese (basic)", "Chinese (advanced)": Which one should I use?
 
-Yes.
+You can start with Basic until you're familiar with Anki customization.
+You can transform a Basic type into an Advanced one, and back: just follow the [Anki manual](http://ankisrs.net/docs/manual.html#customizing-fields).
 
-Open the dialog box to add a new card, and click "Cards....".
+### What's the difference between "Chinese (basic)" and "Chinese (advanced)"?
 
-Now, in the middle left field ("Styling"), scroll down to the bottom. You'll see a list of tone numbers and colors. You can specify a [web color](http://en.wikipedia.org/wiki/Web_color), by name, using one you  find on http://html-color-names.com, including Honeydew and Mediumaquamarine.
+"Chinese (basic)" only has recall (meaning->Hanzi) cards; while "Chinese (advanced)" has both recall and recognition (Hanzi->meaning) cards.
 
-### The sound from Google TTS doesn't match my Pinyin!
+"Chinese (advanced)" also has some extra fields. If you start from a "Chinese (basic)" note type and add the fields by hand, they will be recognized automatically.
+* Mean Word (If you don't have that field, the mean word will be added to the Meaning field).
+* Also Written (If you don't have that field, the alternate writings will be added to the Meaning field).
+* Simplified/Traditional
+* Ruby: like the Color field, but with reading annotated on top of each character.
+* Silhouette: will convert “一大胡同” into “_ _ _ _”, to be displayed on the front side of recall cards.
 
-That's a known issue. Because Google TTS gives the pronunciation based on a given Hanzi, not transcription, it can sometimes use a different transcription from your Anki note.
+### Is it possible to change the tone colours?
 
-In this case, you may want to remove the recording altogether, or record your own.
+Yes. Open the dialog box to add a new card, and click "Cards....".
+
+In "Styling", scroll down to the bottom. You'll see a list of tone numbers and colors. You can specify [any color](http://en.wikipedia.org/wiki/Web_color).
 
 ### Can I have cards for listening comprehension?
 
@@ -52,3 +60,15 @@ Here's to make a "Listening" model:
 3) Click on "+" in the upper right corner
 4) Replace the contents of the "Front Template" with "{{sound}}Listen!"
 5) Click "More->Rename", and rename "Card3" to "Listening"
+
+## Issues
+
+### The sound from Google TTS doesn't match my Pinyin!
+
+That's a known issue. Because Google TTS gives the pronunciation based on a given Hanzi, not transcription, it can sometimes use a different transcription from your Anki note.
+
+In this case, you may want to remove the recording altogether, or record your own.
+
+### I didn't find an answer to my question
+
+Please ask it [here](https://anki.tenderapp.com/discussions/add-ons/1646-chinese-support-add-on)!
