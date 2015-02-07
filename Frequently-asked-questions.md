@@ -8,8 +8,11 @@ Just check the "汉字" button on top of the "Add" window.
 ### Color gets removed when I edit cards from my Anki1 decks
 
 1 Click "Add",
+
 2 Click "Cards",
+
 3 In the "Styling" window (middle left), paste the following :
+
 ```css
     .tone1 {color: red;}
     .tone2 {color: orange;}
@@ -46,6 +49,7 @@ In "Styling", scroll down to the bottom. You'll see a list of tone numbers and c
 
 You can add one yourself easily (this is one of Anki's more powerful features). 
 Here's to make a "Listening" model:
+
 1 Click on Add
 2 Select your "Chinese (Compatible)" note type, and click on "Cards"
 3 Click on "+" in the upper right corner
