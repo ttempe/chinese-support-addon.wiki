@@ -65,5 +65,5 @@ In this case, you may want to remove the recording altogether, or record your ow
 ### I didn't find an answer to my question
 
 Please ask it:
-* on the [support thread](https://anki.tenderapp.com/discussions/add-ons/1646-chinese-support-add-on)!
-* on the [developers thread](https://anki.tenderapp.com/discussions/add-ons/2336-chinese-support-add-on-development)
+* on the [support thread](https://anki.tenderapp.com/discussions/add-ons/1646-chinese-support-add-on) for general usage questions
+* on the [developers thread](https://anki.tenderapp.com/discussions/add-ons/2336-chinese-support-add-on-development) for discussing the future of the add-on
