@@ -9,7 +9,7 @@ Please don't hesitate to add your recommendations (you need to sign-in to Github
 * Look at your statistics every day. Focus on your progress, eg: celebrate when you get to 50 characters.
 * Decide how long you're willing to spend on Anki each day, and set the number of new cards each day accordingly. 3 new cards equates to about 5–10 minutes; 5 cards, 15–20 mins; 10 cards, 40–60 mins.
 * Limit the maximum reviews/day so that you don't get overloaded. At first, set this limit really high. After studying with a particular deck for a while, check your statistics and find out the average amount of cards you study each day. Then set the maximum reviews limit to a little higher than this average.
-* Be selective with which words you add. Don't add cards that are too easy to remember or cards that contain highly specialized vocabulary unless you need it (e.g. 脑血管疾病—this is okay... if you're a doctor).
+* Be selective with which words you add. Don't add cards that are too easy to remember (e.g. 你好) or cards that contain highly specialized vocabulary unless you need it (e.g. 脑血管疾病—this is okay... if you're a doctor).
 * Try to copy the audio and repeat the word out loud (if you're alone). This will help your pronunciation greatly. (Warning: Google TTS pronounces most word with an 'i' sound strangely: e.g. 'zhi')
 * Fiddle with the card settings and make sure the font is large enough.
 * It's okay to miss a day once in a while, that's why you limit the maximum reviews; you will, however, have to spend a little extra time catching up.
