@@ -26,4 +26,22 @@ Accepted field names as well as other settings can be found and edited under Too
     <td>Will auto-fill with the meaning of the word pasted in Hanzi_fields.</td>
     <td>Will use the dictionary specified under Tools->Chinese Support->Set Transcription. If no dictionary is specified, this field will not fill.</td>
   </tr>
+  <tr>
+    <td>English_fields</td>
+    <td>English/英语/英語/英文</td>
+    <td>Will auto-fill with the meaning of the word pasted in Hanzi_fields.</td>
+    <td>Will always fill with English regardless of the dictionary specified under Tools->Chinese Support->Set Transcription.</td>
+  </tr>
+  <tr>
+    <td>German_fields</td>
+    <td>German/Deutsch/德语/德語/德文</td>
+    <td>Will auto-fill with the meaning of the word pasted in Hanzi_fields.</td>
+    <td>Will always fill with German regardless of the dictionary specified under Tools->Chinese Support->Set Transcription.</td>
+  </tr>
+  <tr>
+    <td>French_fields</td>
+    <td>French/le français/法语/法語/法文</td>
+    <td>Will auto-fill with the meaning of the word pasted in Hanzi_fields.</td>
+    <td>Will always fill with French regardless of the dictionary specified under Tools->Chinese Support->Set Transcription.</td>
+  </tr>
 </table> 
