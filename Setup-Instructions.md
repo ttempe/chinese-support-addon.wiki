@@ -12,7 +12,7 @@ After installing the add-on from Anki 2's "Add-ons->Browse & Install" menu, ther
 
 The add-on will work on any note type, provided:
 * that the "汉字" button is checked
-* that the note has fields called "Hanzi", "Meaning", "Pinyin", "Color" and "Sound".
+* that the note has fields called "Hanzi", "Meaning", "Reading", "Color" and "Sound".
 
 Just type a Chinese word or phrase in the Hanzi field, and the other fields fill up automatically!
 
