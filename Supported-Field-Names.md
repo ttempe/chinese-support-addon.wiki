@@ -30,18 +30,61 @@ Accepted field names as well as other settings can be found and edited under Too
     <td>English_fields</td>
     <td>English/英语/英語/英文</td>
     <td>Will auto-fill with the meaning of the word pasted in Hanzi_fields.</td>
-    <td>Will always fill with English regardless of the dictionary specified under Tools->Chinese Support->Set Transcription.</td>
+    <td>Will always fill with English regardless of the dictionary specified under Tools->Chinese Support->Use local dictionary.</td>
   </tr>
   <tr>
     <td>German_fields</td>
     <td>German/Deutsch/德语/德語/德文</td>
     <td>Will auto-fill with the meaning of the word pasted in Hanzi_fields.</td>
-    <td>Will always fill with German regardless of the dictionary specified under Tools->Chinese Support->Set Transcription.</td>
+    <td>Will always fill with German regardless of the dictionary specified under Tools->Chinese Support->Use local dictionary.</td>
   </tr>
   <tr>
     <td>French_fields</td>
     <td>French/le français/法语/法語/法文</td>
     <td>Will auto-fill with the meaning of the word pasted in Hanzi_fields.</td>
-    <td>Will always fill with French regardless of the dictionary specified under Tools->Chinese Support->Set Transcription.</td>
+    <td>Will always fill with French regardless of the dictionary specified under Tools->Chinese Support->Use local dictionary.</td>
+  </tr>
+  <tr>
+    <td>Transcription_fields</td>
+    <td>Reading</td>
+    <td>Will auto-fill with the transcription of the word pasted in Hanzi_fields.</td>
+    <td>Will use the method of transcription specified under Tools->Chinese Support->Set Transcription. If the character is a 多音字, then only one pronunciation will be chosen.</td>
+  </tr>
+  <tr>
+    <td>Pinyin_fields</td>
+    <td>Pinyin/PY/拼音/大陆拼音/大陸拼音</td>
+    <td>Will auto-fill with the transcription of the word pasted in Hanzi_fields.</td>
+    <td>Will always fill with Pinyin regardless of the method of transcription specified under Tools->Chinese Support->Use local dictionary.</td>
+  </tr>
+  <tr>
+    <td>PinyinTW_fields</td>
+    <td>PinyinTW/PYTW/臺灣拼音/台灣拼音/台湾拼音</td>
+    <td>Will auto-fill with the transcription of the word pasted in Hanzi_fields.</td>
+    <td>Will always fill with Pinyin (Taiwan) regardless of the method of transcription specified under Tools->Chinese Support->Use local dictionary.</td>
+  </tr>
+  <tr>
+    <td>Cantonese_fields</td>
+    <td>Cantonese/廣東話/广东话/粵語/粤语/廣州話/广州话/粵/粤/粵拼/粤拼</td>
+    <td>Will auto-fill with the transcription of the word pasted in Hanzi_fields.</td>
+    <td>Will always fill with Jyutping regardless of the method of transcription specified under Tools->Chinese Support->Use local dictionary.</td>
+  </tr>
+  <tr>
+    <td>Bopomofo_fields</td>
+    <td>注音符號/註音符號/注音符号/Bopomofo/ㄅㄆㄇㄈ</td>
+    <td>Will auto-fill with the transcription of the word pasted in Hanzi_fields.</td>
+    <td>Will always fill with Bopomofo regardless of the method of transcription specified under Tools->Chinese Support->Use local dictionary.</td>
+  </tr>
+  <tr>
+    <td>Sound_fields</td>
+    <td>Audio/Sound/Spoken/声音/聲音</td>
+    <td>Will auto-fill with the pronunciation of the word pasted in Hanzi_fields.</td>
+    <td>Will use the TTS engine specified under Tools->Chinese Support->Set speech engine. The audio may not match the transcription: see < https://github.com/ttempe/chinese-support-addon/wiki/Frequently-asked-questions >.</td>
+  </tr>
+  <tr>
+    <td>Sound_fields</td>
+    <td>Audio/Sound/Spoken/声音/聲音</td>
+    <td>Will auto-fill with the pronunciation of the word pasted in Hanzi_fields.</td>
+    <td>Will use the TTS engine specified under Tools->Chinese Support->Set speech engine. The audio may not match the transcription: see < https://github.com/ttempe/chinese-support-addon/wiki/Frequently-asked-questions >.</td>
   </tr>
 </table> 
+
