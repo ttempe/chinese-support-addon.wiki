@@ -5,7 +5,7 @@ Please don't hesitate to add your recommendations (you need to sign-in to Github
 
 * Be sure to review every day. Find a way to include Anki in your daily routine (eg: before sleeping, or during your commute) to keep going past the 3-months period.
 * If you have one-on-one lessons: ask your teacher to add the new vocabulary for you (the teacher can have a synced copy of each student's deck with the "File->Switch profile" feature.)
-* Start slow, aim high. If you add too many cards the 1st week, you won't be able to keep up when your enthusiasm fades.
+* Start slow, aim for the long-term. If you add too many cards the 1st week, you won't be able to keep up when your enthusiasm fades. 
 * Look at your statistics every day. Focus on your progress, eg: celebrate when you get to 50 characters.
 * Decide how long you're willing to spend on Anki each day, and set the number of new cards each day accordingly. 3 new cards equates to about 5–10 minutes; 5 cards, 15–20 mins; 10 cards, 40–60 mins.
 * Limit the maximum reviews/day so that you don't get overloaded. At first, set this limit really high. After studying with a particular deck for a while, check your statistics and find out the average amount of cards you study each day. Then set the maximum reviews limit to a little higher than this average.
