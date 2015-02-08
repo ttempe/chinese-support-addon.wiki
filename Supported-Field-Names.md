@@ -81,10 +81,29 @@ Accepted field names as well as other settings can be found and edited under Too
     <td>Will use the TTS engine specified under Tools->Chinese Support->Set speech engine. The audio may not match the transcription: see < https://github.com/ttempe/chinese-support-addon/wiki/Frequently-asked-questions >.</td>
   </tr>
   <tr>
-    <td>Sound_fields</td>
-    <td>Audio/Sound/Spoken/声音/聲音</td>
+    <td>Sound_Mandarin_fields</td>
+    <td>Sound - Mandarin</td>
     <td>Will auto-fill with the pronunciation of the word pasted in Hanzi_fields.</td>
-    <td>Will use the TTS engine specified under Tools->Chinese Support->Set speech engine. The audio may not match the transcription: see < https://github.com/ttempe/chinese-support-addon/wiki/Frequently-asked-questions >.</td>
+    <td>Will always use Google TTS (Mandarin) regardless of the TTS engine specified under Tools->Chinese Support->Set speech engine.</td>
+  </tr>
+  <tr>
+    <td>Sound_Cantonese_fields</td>
+    <td>Sound - Cantonese</td>
+    <td>Will auto-fill with the pronunciation of the word pasted in Hanzi_fields.</td>
+    <td>Will always use Google TTS (Cantonese) regardless of the TTS engine specified under Tools->Chinese Support->Set speech engine.</td>
+  </tr>
+  </tr>
+  <tr>
+    <td>Simplified_fields</td>
+    <td>Simplified/Simp/Simp./简体/簡體/简化/簡化/简体字/簡體字/简化字/簡化字</td>
+    <td>Will auto-fill with the simplified form of the word pasted in Hanzi_fields.</td>
+    <td>If the word pasted in Hanzi_fields is already in simplified form, or if no simplified form can be found, this field will remain blank.</td>
+  </tr>
+  <tr>
+    <td>Traditional_fields</td>
+    <td>Traditional/Trad/Trad./繁体/繁體/繁体字/繁體字</td>
+    <td>Will auto-fill with the traditional form of the word pasted in Hanzi_fields.</td>
+    <td>If the word pasted in Hanzi_fields is already in traditional form, or if no traditional form can be found, this field will remain blank.</td>
   </tr>
 </table> 
 
