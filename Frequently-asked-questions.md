@@ -11,7 +11,7 @@
 * <a href="#Can I have cards for listening comprehension?">Can I have cards for listening comprehension?</a>
 * <a href="#What is the Silhouette field for?">What is the Silhouette field for?</a>
 
-<a href="#usage">**Usage<**/a>
+<a href="#usage">**Usage**</a>
 * <a href="#How to correct tone numbers?">How to correct tone numbers?</a>
 
 <a href="#Issues">**Issues**</a>
