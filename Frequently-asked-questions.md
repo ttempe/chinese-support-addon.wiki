@@ -1,20 +1,20 @@
 ## Index
 
-<a href="#Anki 1">Anki 1 Compatibility</a>
+<a href="#Anki 1">**Anki 1 Compatibility**</a>
 * <a href="#Is this plugin compatible with Anki 1 Pinyin Toolkit cards?">Is this plugin compatible with Anki 1 Pinyin Toolkit cards?</a>
 * <a href="#Color gets removed when I edit cards from my Anki1 decks">Color gets removed when I edit cards from my Anki1 decks</a>
 
-<a href="#Notes and models">Notes and models</a>
+<a href="#Notes and models">**Notes and models**</a>
 * <a href="#basic advanced">Chinese (basic)", "Chinese (advanced)": Which one should I use?</a>
 * <a href="#basic advanced differences">What's the difference between "Chinese (basic)" and "Chinese (advanced)"?</a>
 * <a href="#Is it possible to change the tone colours?">Is it possible to change the tone colours?</a>
 * <a href="#Can I have cards for listening comprehension?">Can I have cards for listening comprehension?</a>
 * <a href="#What is the Silhouette field for?">What is the Silhouette field for?</a>
 
-<a href="#usage">Usage</a>
+<a href="#usage">**Usage<**/a>
 * <a href="#How to correct tone numbers?">How to correct tone numbers?</a>
 
-<a href="#Issues">Issues</a>
+<a href="#Issues">**Issues**</a>
 * <a href="#The sound from Google TTS doesn't match my Pinyin!">The sound from Google TTS doesn't match my Pinyin!</a>
 * <a href="#I didn't find an answer to my question">I didn't find an answer to my question</a>
 
