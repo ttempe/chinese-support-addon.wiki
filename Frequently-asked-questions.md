@@ -3,6 +3,7 @@
 <a href="#Anki 1">**Anki 1 Compatibility**</a>
 * <a href="#Is this plugin compatible with Anki 1 Pinyin Toolkit cards?">Is this plugin compatible with Anki 1 Pinyin Toolkit cards?</a>
 * <a href="#Color gets removed when I edit cards from my Anki1 decks">Color gets removed when I edit cards from my Anki1 decks</a>
+* <a href="cloze">Is it possible to use Chinese with clozes cards?</a>
 
 <a href="#Notes and models">**Notes and models**</a>
 * <a href="#basic advanced">Chinese (basic)", "Chinese (advanced)": Which one should I use?</a>
@@ -41,6 +42,14 @@ Just check the "汉字" button on top of the "Add" window.
     .tone4 {color: blue;}
     .tone5 {color: gray;}
 ```
+
+<a name="cloze">
+### Is it possible to use Chinese with clozes cards?
+
+Yes, it's possible.
+First, duplicate the Cloze type. Then, rename the 1st field to "Hanzi", and add "Meaning", "Transcription" and "Color" fields. Don't forget to adjust your front/back templates to your liking, and to follow <a href="#Color gets removed when I edit cards from my Anki1 decks">this tip</a> to get tone coloring working.
+
+Please note that you need at least version 0.10.9, otherwise the Color field will be erroneous.
 
 <a name="Notes and models">
 ## Notes and models 
