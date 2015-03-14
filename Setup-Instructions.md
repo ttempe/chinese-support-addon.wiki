@@ -21,6 +21,6 @@ Click on "Cards" for a preview
 ![Installing](http://alysse.org/~thomas/misc/anki2/c4.png)
 ![Installing](http://alysse.org/~thomas/misc/anki2/c5.png)
 
-For translation to work, you need to install a dictionary.
+For translation to work, you need to choose a dictionary.
 
 ![Installing](http://alysse.org/~thomas/misc/anki2/c0.png)
