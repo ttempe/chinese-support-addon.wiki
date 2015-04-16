@@ -38,7 +38,7 @@ Chinese, maybe more than other languages, has many, many synonyms (chinese words
 
 ### Distinguish synonyms to learn them better
 
-Here's a great tip posted by *itraveler* on the [Anki-help Google Group](https://groups.google.com/forum/#!topic/anki-users/FdMKuxgeCqU).
+Here's a great tip posted by *itraveler* on the [Anki-help Google Group](https://groups.google.com/d/topic/ankisrs/Fldk4pnEVHU/discussion).
 
 > The problem of polysemy is the main difficulty in the study of vocabulary. The best way to solve it, as mentioned in the manual and by other users, is the use of context. For myself, I found a solution using two Note Types:
 > 
