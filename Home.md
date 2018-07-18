@@ -20,7 +20,7 @@ See also:
 
 If you are having difficulties typing Chinese characters, you may need to configure a Chinese Input Method (IME) in your operating system. Here's how:
 * [on Windows](http://answers.microsoft.com/en-us/windows/forum/windows_7-desktop/how-can-i-input-chinese-in-windows-7-english/4d6537a3-3e0f-43e6-9fb1-856791f6db78)
-* On Ubunt Linux or Mac OS : go to System Parameters->Language settings.
+* On Ubuntu Linux or Mac OS : go to System Parameters->Language settings.
 You may need to consult your Operating System's documentation.
 
 ### What works
